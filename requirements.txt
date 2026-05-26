@@ -1,0 +1,6 @@
+streamlit
+openai
+chromadb
+python-dotenv
+pypdf
+tiktoken
